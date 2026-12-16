@@ -1,0 +1,5 @@
+# Prijava bezbednosnog problema na sajtu / Report a security issue on this site
+Contact: tel:+381637846766
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: sr, en
+Canonical: https://alupvcstrikan.rs/.well-known/security.txt
