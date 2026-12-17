@@ -671,7 +671,7 @@ h1, h2, h3 {
 @media (max-width: 700px) {
   .films, .films-text { grid-template-columns: 1fr; }
   .films-text { gap: .6rem; }
-  .film-tall { width: min(100%, 17rem); }
+  .film-tall { width: min(100%, 17rem); margin-inline: auto; }
   body { padding-bottom: 4.75rem; }
   .bar { min-height: 4rem; gap: .75rem; }
   .bar > .btn-call { display: none; }
